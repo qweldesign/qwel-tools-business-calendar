@@ -1,6 +1,8 @@
 /**
- * Root
+ * Foundation - Root
  */
+
+@use "variables" as *;
 
 :root {
   @each $key, $color in $theme-colors {
@@ -27,7 +29,7 @@
   @each $key, $value in $heading-typography {
     --heading-#{$key}: #{$value};
   }
-  
+
   @each $key, $size in $font-sizes {
     --font-size--#{$key}: #{$size};
   }

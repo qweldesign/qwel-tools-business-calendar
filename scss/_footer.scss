@@ -2,21 +2,23 @@
  * Layout - Footer
  */
 
+@use "variables" as *;
+
 .footer {
-  padding: space("x-large") 0;
   @include background("primary");
+  padding: space("x-large") 0;
   text-align: center;
 
   &__inner {
     @include row(center);
-    gap: space("large");
     @include container();
+    gap: space("large");
   }
 
   &__item {
+    @include small-text();
     display: inline-flex;
     align-items: center;
-    @include small-text();
 
     .icon {
       margin-inline-end: space("x-small");

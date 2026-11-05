@@ -1,12 +1,14 @@
 // Form
 
+@use "../settings" as *;
+
 @mixin form() {
   label {
     display: block;
 
-    span.required {
-      color: #cc3333; //hsl(0, 60%, 50%)
+    span.is-required {
       @include small-text();
+      color: theme-color("secondary");
     }
   }
 
@@ -17,7 +19,7 @@
   }
 
   input[type="file"] {
-    outline: 0;  
+    outline: 0;
   }
 
   textarea {
